@@ -56,3 +56,8 @@ Lembre de dar `git pull` depois para trazer as palavras novas.
 - **Busca**: procura no nome e na legenda (sem se importar com acentos).
 - **Categorias**: filtram os cards.
 - Cada card mostra o número da palavra na ordem em que foi adicionada (nº 001 = a primeira).
+
+## Widget no iPhone
+
+Dá para ter uma palavrinha sorteada na Tela de Início do iPhone. Veja
+[`widget/README.md`](widget/README.md).
